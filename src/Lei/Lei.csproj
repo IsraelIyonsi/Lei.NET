@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <LangVersion>latest</LangVersion>
@@ -10,7 +10,7 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
 
     <PackageId>Lei.Net</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Authors>Israel Iyonsi</Authors>
     <Description>Correct, zero-dependency validation and parsing of Legal Entity Identifiers (LEI, ISO 17442) with ISO 7064 MOD 97-10 check-digit computation and self-checking reference test vectors. For MiFID II / EMIR reporting, KYC, and regulatory identifier pipelines.</Description>
     <PackageTags>lei;legal-entity-identifier;iso17442;iso7064;mod97;gleif;mifid;emir;kyc;regulatory;identifier;fintech</PackageTags>
